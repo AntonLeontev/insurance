@@ -15,6 +15,8 @@
         }
     </style>
 
+    <script defer src="https://umami.super-anton.ru/script.js" data-website-id="e9f0b79b-0343-49b2-847f-da47dfbae949"></script>
+
     <!-- Yandex.Metrika counter -->
     <script type="text/javascript">
         (function(m,e,t,r,i,k,a){
